@@ -1,0 +1,15 @@
+{
+  "name": "hellomanadesign",
+  "description": "Design plugins by Melisa Cakiroglu",
+  "owner": {
+    "name": "Melisa Cakiroglu",
+    "url": "https://github.com/Hellomanadesign"
+  },
+  "plugins": [
+    {
+      "name": "foldframe",
+      "source": "./",
+      "description": "Adapt existing iPhone screens in Figma to iPhone Duo's cover and inner displays."
+    }
+  ]
+}
