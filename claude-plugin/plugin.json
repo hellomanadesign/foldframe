@@ -1,0 +1,15 @@
+{
+  "name": "foldframe",
+  "displayName": "Foldframe",
+  "version": "1.0.0",
+  "description": "Adapt existing iPhone screens in Figma to iPhone Duo's cover and inner displays: keeps the phone layout, decides which screens go side by side, and reports every change.",
+  "author": {
+    "name": "Melisa Cakiroglu",
+    "url": "https://github.com/Hellomanadesign"
+  },
+  "license": "MIT",
+  "keywords": ["iphone-duo", "foldable", "figma", "ios", "design", "layout"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.figma.com/legal/privacy/",
+  "repository": "https://github.com/Hellomanadesign/foldframe"
+}
