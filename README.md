@@ -4,6 +4,23 @@ Adapt your existing iPhone screens in Figma to **iPhone Duo**, the foldable iPho
 
 Foldframe keeps your phone layout and uses your own components and tokens. It builds three frames per screen: cover portrait (466×678), inner portrait (669×951) and inner landscape (951×669). It decides which screens should sit side by side on the inner display, such as a list and its detail, puts the bars where iPhone Duo puts them, and ends with a table of every screen whose layout changed and why.
 
+## Install
+
+**Claude app or claude.ai**
+
+1. Download [foldframe-skill.zip](https://github.com/Hellomanadesign/foldframe/releases/latest/download/foldframe-skill.zip).
+2. In Claude, go to **Customize → Skills**, choose to upload a skill, and select the ZIP. Don't unzip it first.
+3. Turn the skill on, and connect the **Figma** connector under **Customize → Connectors** if you haven't already.
+
+**Claude Code**
+
+```
+/plugin marketplace add Hellomanadesign/foldframe
+/plugin install foldframe@hellomanadesign
+```
+
+This installs the skill and the Figma connector together.
+
 ## What you need
 
 - The **Figma connector** in Claude. The plugin includes it; connect it with your own Figma account.
